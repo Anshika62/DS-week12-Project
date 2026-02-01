@@ -2,6 +2,8 @@ import numpy as np
 import pickle
 from flask import Flask, request, render_template
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 model = pickle.load(open(r"E:/DEVELOPERS_ARENA(INTERNSHIP)PROJECTS/Week-12/deployment/model.pkl", "rb"))
